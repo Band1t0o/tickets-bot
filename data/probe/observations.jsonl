@@ -2107,3 +2107,6 @@
 {"ts": "2026-12-27T21:50:09+00:00", "origin": "PRG", "destination": "NRT", "depart_date": "2027-01-12", "min_price": 16399.0, "n_offers": 10, "currency": "CZK"}
 {"ts": "2026-12-27T21:50:22+00:00", "origin": "FRA", "destination": "NRT", "depart_date": "2027-01-12", "min_price": 12991.0, "n_offers": 7, "currency": "CZK"}
 {"ts": "2026-12-27T21:50:35+00:00", "origin": "NRT", "destination": "MNL", "depart_date": "2027-01-22", "min_price": 5187.0, "n_offers": 10, "currency": "CZK"}
+{"ts": "2026-12-28T01:55:33+00:00", "origin": "PRG", "destination": "NRT", "depart_date": "2027-01-12", "min_price": 16399.0, "n_offers": 10, "currency": "CZK"}
+{"ts": "2026-12-28T01:55:46+00:00", "origin": "FRA", "destination": "NRT", "depart_date": "2027-01-12", "min_price": 13104.0, "n_offers": 7, "currency": "CZK"}
+{"ts": "2026-12-28T01:55:58+00:00", "origin": "NRT", "destination": "MNL", "depart_date": "2027-01-22", "min_price": 5187.0, "n_offers": 10, "currency": "CZK"}
